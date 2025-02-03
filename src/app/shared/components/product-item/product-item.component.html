@@ -1,0 +1,33 @@
+<div class="item">
+  <div routerLink="/details/{{ data.id }}">
+    <img src="{{ data.image }}" alt="" />
+    <div class="body">
+      <h4>{{ data.title }}</h4>
+      <p>{{ data.description }}</p>
+    </div>
+  </div>
+  <div class="px-3 mb-2 d-flex justify-content-between align-items-center">
+    <!-- Hide the "Add to Cart" button if addedButton is true -->
+    <button
+      class="btn btn-success"
+      *ngIf="!addButton && !addedButton"
+      (click)="addButton = true"
+    >
+      {{ textButton }}
+    </button>
+    <div class="d-flex w-75" *ngIf="addButton && !addedButton">
+      <input type="number" class="form-control" [(ngModel)]="amount" />
+      <button
+        class="btn btn-danger"
+        (click)="clickButton()"
+        (click)="addedButton = true"
+      >
+        Add
+      </button>
+    </div>
+    <div class="d-flex w-75" *ngIf="addedButton">
+      <button class="btn btn-warning">In Cart</button>
+    </div>
+    <span>{{ data.price }} </span>
+  </div>
+</div>

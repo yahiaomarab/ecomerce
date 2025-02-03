@@ -1,0 +1,27 @@
+<div class="box mt-5">
+    <div class="box mt-5">
+        <div class="my-2 w-25 ">
+            <app-select [data]="categories" [title]="'Categories'"
+                (selectedValue)="filterCategory($event)"></app-select>
+        </div>
+        <div class="row ">
+            <div class="col-md-4 col-lg-3 col-sm-12" *ngFor="let item of products" >
+                <app-product-item    [data]="item" [textButton]="'Add To Cart'" (item)="addToCart($event)" ></app-product-item>
+            </div>
+        </div>
+    </div>
+    <div class="error-message" *ngIf="isError" [@fadeInOut]>
+        <div class="alert alert-danger">
+            <i class="fa fa-exclamation-triangle" aria-hidden="true"></i>
+            <span>Error {{ errorResponse.status }}:</span>
+            <span>Type: {{ errorResponse.errorType }}</span>
+            {{ errorResponse.error.message }}
+            <button (click)="closeError()" class="close" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+    </div>
+    <div class="text-center width-100" *ngIf="isLoading">
+        <app-spinner></app-spinner>
+    </div>
+</div>

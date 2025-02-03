@@ -1,0 +1,33 @@
+
+.navbar {
+  background-color: #19283f;
+}
+.navbar .nav-link{
+  color: white;
+}
+span{
+  color: white;
+}
+.navbar .nav-link.active,
+.navbar .nav-link:focus,
+.navbar .nav-link:hover{
+  color: #33d1cc;
+}
+.navbar .search{
+  border-left:  1px solid #33d1cc;
+}
+.navbar .search svg{
+  color:#33d1cc;
+}
+.navbar .navbar-toggler{
+  color: white;
+  border-color: white;
+  font-size: 15px;
+}
+
+.navbar .navbar-toggler:focus{
+box-shadow: none;
+}
+.navbar .navbar-toggler[aria-expanded="true"]{
+  border-color: #33d1cc;
+}
