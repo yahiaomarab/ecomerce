@@ -2,7 +2,7 @@
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-An Angular e-commerce front end with authentication, product catalogue and cart modules.
+An Angular e-commerce front end with authentication, product catalogue and cart modules, backed by the FakeStore API.
 
 ## Features
 
@@ -25,8 +25,8 @@ npm run build
 
 ## Status
 
-Learning project (2025).
+Learning project (2025). Data comes from the public FakeStore API (`src/environment/environment.ts`); auth/cart calls depend on that API. Verification (2026-12-31): source inspected (Angular 16); a fresh local run/screenshot was not completed in this pass, so none is shown and commands above are from `package.json`, not re-verified.
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
