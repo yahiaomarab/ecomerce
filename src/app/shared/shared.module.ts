@@ -8,7 +8,6 @@ import { SpinnerComponent } from './components/spinner/spinner/spinner.component
 import { SelectComponent } from './components/select/select.component';
 import { ProductItemComponent } from './components/product-item/product-item.component';
 import { FormsModule } from '@angular/forms';
-import { AuthModule } from '../auth/auth.module';
 
 
 
@@ -24,10 +23,10 @@ import { AuthModule } from '../auth/auth.module';
     BrowserModule,
     HttpClientModule,
     RouterModule,
-    FormsModule,
-    AuthModule
+    FormsModule
   ],
   exports:[
+    FormsModule,
     HeaderComponent,
     SpinnerComponent,
     SelectComponent,

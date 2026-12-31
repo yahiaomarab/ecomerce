@@ -25,8 +25,7 @@ npm run build
 
 ## Status
 
-Learning project (2025). Data comes from the public FakeStore API (`src/environment/environment.ts`); auth/cart calls depend on that API. Verification (2026-12-31): source inspected (Angular 16); a fresh local run/screenshot was not completed in this pass, so none is shown and commands above are from `package.json`, not re-verified.
-
+Learning project (2025). Data comes from the public FakeStore API (`src/environment/environment.ts`); auth/cart calls depend on that API. Verified run (2026-12-31): after fixing a circular module import (`SharedModule` <-> `AuthModule`, which made `ng build` fail with a stack overflow) and missing Forms/ReactiveForms module imports, `ng build` succeeds and the login + products pages were run and screenshotted locally with live FakeStore data. Note: Angular 16 — use Node 18 for the smoothest install/build.
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)

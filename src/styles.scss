@@ -1,8 +1,10 @@
-/* You can add global styles to this file, and also import other style files */
-body{
-    padding: 0;
-    margin: 0 !important;
+/* Global styles */
+body {
+  padding: 0;
+  margin: 0 !important;
+  background-color: #f4f6f8;
+  color: #1c2733;
 }
-*{
-    font-family: monospace;
+* {
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
